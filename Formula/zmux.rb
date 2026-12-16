@@ -1,6 +1,6 @@
 class Zmux < Formula
   desc "Terminal multiplexer session manager"
-  homepage File.join("https://github.com", "tiberiu-dascal", "zmux")
+  homepage "https://github.com/tiberiu-dascal/zmux"
   url File.join("https://github.com", "tiberiu-dascal", "zmux", "archive", "refs", "tags", "v0.1.tar.gz")
   sha256 "634196caa1cbb0c93a3ce84e16677708acfc434a94f9e6689ca4fe0edfa9c0fd"
   license "MIT"
